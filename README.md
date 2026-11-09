@@ -1,16 +1,62 @@
-## Hi there 👋
+<h1 align="center">Antonio Rufino</h1>
+<p align="center"><strong>Independent Researcher & Software Builder</strong><br/>AI Systems · Programming Languages · Model Efficiency · Verifiable Infrastructure</p>
 
-<!--
-**Antoniorjr4/Antoniorjr4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/Antoniorjr4/Aletheia">Aletheia</a> ·
+  <a href="https://github.com/Antoniorjr4/commitment-based-knowledge-distillation">Knowledge Distillation</a> ·
+  <a href="https://github.com/AnnaProtocol">ANNΛ Protocol</a>
+</p>
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build and investigate systems at the intersection of **AI, software engineering, and verifiable execution**. My work spans programming-language design for AI agents, knowledge distillation and model fidelity, and blockchain-based accountability infrastructure.
+
+My background also includes more than two decades of industrial operations and maintenance leadership, shaping a practical approach to reliability, risk, and engineering.
+
+## Featured work
+
+### 01 · [Aletheia](https://github.com/Antoniorjr4/Aletheia)
+**A programming language and execution system for accountable AI agents.**
+
+Aletheia explores how integrity, capabilities, effects, linear obligations, refinements, resource budgets, and transactions can be checked together before agent execution.
+
+**Marco Zero v0.4 (November 2026)** documents:
+- Bounded lists and loops, with static worst-case budget accounting.
+- Versioned model contracts (Δ), including provider identity, context overhead, and runtime drift detection.
+- A Rust-based compiler/runtime and a Python backend with 29 differential test cases requiring byte-identical execution journals.
+- Simulated and live prompt-injection evaluations, with explicit limits on what has been formally proved.
+
+*Research prototype in active development. Tests and runtime checks should not be confused with mechanized proofs.*
+
+### 02 · Knowledge Distillation & Model Fidelity
+**Exploring smaller, more efficient AI systems and auditable teacher–student learning.**
+
+- [Commitment-Based Knowledge Distillation](https://github.com/Antoniorjr4/commitment-based-knowledge-distillation) — experiments and methods around knowledge transfer.
+- [Auditable Teacher–Student Fidelity](https://github.com/Antoniorjr4/auditable-teacher-student-fidelity) — studying evidence and verification of student behavior.
+
+I also experiment with local inference and fine-tuning, seeking practical efficiency on modest hardware.
+
+### 03 · [ANNΛ Protocol](https://github.com/AnnaProtocol)
+**Infrastructure for AI accountability, identity, reputation, and attestations.**
+
+Selected public repositories:
+- [Core system](https://github.com/AnnaProtocol/annaprotocol)
+- [Website](https://github.com/AnnaProtocol/annaprotocol.com)
+- [Dashboard](https://github.com/AnnaProtocol/dashboard.annaprotocol.online)
+
+Explore the [ANNΛ Protocol website](https://annaprotocol.online) and [dashboard](https://dashboard.annaprotocol.online).
+
+## Additional projects
+
+- [AvalonCert MVP](https://github.com/Antoniorjr4/AvalonCertMVP)
+- [KYC demo](https://github.com/Antoniorjr4/funs-kyc-demo)
+- [FTX demo](https://github.com/Antoniorjr4/jake-gagain-ftx-demo)
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/company/annaprotocol/) — ANNΛ Protocol organization
+- [GitHub organization](https://github.com/AnnaProtocol)
+
+---
+
+<sub>Independent research and engineering. Project maturity, test coverage, and guarantees are described in each repository.</sub>
