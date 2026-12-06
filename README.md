@@ -3,13 +3,12 @@
 
 <p align="center">
   <a href="https://github.com/Antoniorjr4/Aletheia">Aletheia</a> ·
-  <a href="https://github.com/Antoniorjr4/commitment-based-knowledge-distillation">Knowledge Distillation</a> ·
-  <a href="https://github.com/AnnaProtocol">ANNΛ Protocol</a>
+  <a href="https://github.com/Antoniorjr4/commitment-based-knowledge-distillation">Knowledge Distillation</a>
 </p>
 
 ## About
 
-I build and investigate systems at the intersection of **AI, software engineering, and verifiable execution**. My work spans programming-language design for AI agents, knowledge distillation and model fidelity, and blockchain-based accountability infrastructure.
+I build and investigate systems at the intersection of **AI, software engineering, and verifiable execution**. My work spans programming-language design for AI agents, knowledge distillation and model fidelity, and, previously, blockchain-based accountability infrastructure.
 
 My background also includes more than two decades of industrial operations and maintenance leadership, shaping a practical approach to reliability, risk, and engineering.
 
@@ -40,19 +39,21 @@ I also experiment with local inference and fine-tuning on modest hardware:
 
 - [moe-nvme-limits](https://github.com/Antoniorjr4/moe-nvme-limits) — a measured post-mortem of two attempts to run large models on small home hardware (ternary sparse models and NVMe-streamed Mixture-of-Experts), with raw evidence.
 
-### 03 · [ANNΛ Protocol](https://github.com/AnnaProtocol)
+## Archived projects
+
+These projects are no longer maintained. Their repositories remain public for reference.
+
+### [ANNΛ Protocol](https://github.com/AnnaProtocol) · 2025–2026
 **Infrastructure for AI accountability, identity, reputation, and attestations.**
 
-Selected public repositories:
+An experiment in recording and verifying AI-related attestations with cryptographic commitments and smart contracts. Archived in December 2026.
+
 - [Core system](https://github.com/AnnaProtocol/annaprotocol)
 - [Website](https://github.com/AnnaProtocol/annaprotocol.com)
 - [Dashboard](https://github.com/AnnaProtocol/dashboard.annaprotocol.online)
 
-Explore the [ANNΛ Protocol website](https://annaprotocol.com) and [dashboard](https://dashboard.annaprotocol.online).
-
-## Additional projects
-
-- [AvalonCert](https://github.com/Antoniorjr4/AvalonCertMVP) — blockchain-backed certificate issuance and verification (Next.js MVP, 2025); an early precursor of ANNΛ Protocol.
+### [AvalonCert](https://github.com/Antoniorjr4/AvalonCertMVP) · 2025
+Blockchain-backed certificate issuance and verification (Next.js MVP); an early precursor of ANNΛ Protocol.
 
 ## Connect
 
