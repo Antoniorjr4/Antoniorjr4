@@ -26,6 +26,8 @@ Aletheia explores how integrity, capabilities, effects, linear obligations, refi
 - A Rust-based compiler/runtime and a Python backend with 29 differential test cases requiring byte-identical execution journals.
 - Simulated and live prompt-injection evaluations, with explicit limits on what has been formally proved.
 
+Website and documentation: [Λletheia](https://antoniorjr4.github.io/Web_Aletheia/) ([source](https://github.com/Antoniorjr4/Web_Aletheia)).
+
 *Research prototype in active development. Tests and runtime checks should not be confused with mechanized proofs.*
 
 ### 02 · Knowledge Distillation & Model Fidelity
@@ -34,7 +36,9 @@ Aletheia explores how integrity, capabilities, effects, linear obligations, refi
 - [Commitment-Based Knowledge Distillation](https://github.com/Antoniorjr4/commitment-based-knowledge-distillation) — experiments and methods around knowledge transfer.
 - [Auditable Teacher–Student Fidelity](https://github.com/Antoniorjr4/auditable-teacher-student-fidelity) — studying evidence and verification of student behavior.
 
-I also experiment with local inference and fine-tuning, seeking practical efficiency on modest hardware.
+I also experiment with local inference and fine-tuning on modest hardware:
+
+- [moe-nvme-limits](https://github.com/Antoniorjr4/moe-nvme-limits) — a measured post-mortem of two attempts to run large models on small home hardware (ternary sparse models and NVMe-streamed Mixture-of-Experts), with raw evidence.
 
 ### 03 · [ANNΛ Protocol](https://github.com/AnnaProtocol)
 **Infrastructure for AI accountability, identity, reputation, and attestations.**
@@ -44,13 +48,11 @@ Selected public repositories:
 - [Website](https://github.com/AnnaProtocol/annaprotocol.com)
 - [Dashboard](https://github.com/AnnaProtocol/dashboard.annaprotocol.online)
 
-Explore the [ANNΛ Protocol website](https://annaprotocol.online) and [dashboard](https://dashboard.annaprotocol.online).
+Explore the [ANNΛ Protocol website](https://annaprotocol.com) and [dashboard](https://dashboard.annaprotocol.online).
 
 ## Additional projects
 
-- [AvalonCert MVP](https://github.com/Antoniorjr4/AvalonCertMVP)
-- [KYC demo](https://github.com/Antoniorjr4/funs-kyc-demo)
-- [FTX demo](https://github.com/Antoniorjr4/jake-gagain-ftx-demo)
+- [AvalonCert](https://github.com/Antoniorjr4/AvalonCertMVP) — blockchain-backed certificate issuance and verification (Next.js MVP, 2025); an early precursor of ANNΛ Protocol.
 
 ## Connect
 
